@@ -1,10 +1,10 @@
 """Entry for make.fun: The Cat Clearly Did Not Knock Over That Mug.
 
-Writes one square picture to /output/entry.png: a plump silver-grey British
-Shorthair sitting primly on a kitchen table beside a freshly knocked-over
-teal coffee mug, coffee spilled and dripping off the table edge, a trail of
+Writes one square picture to /output/entry.png: a plump ginger tabby
+sitting primly on a kitchen table beside a freshly knocked-over red
+coffee mug, coffee spilled and dripping off the table edge, a trail of
 coffee paw prints leading straight to its paws — and a face of total
-innocence. It was clearly like that when she got here.
+innocence. It was clearly like that when he got here.
 
 The artwork (generated with Muse Image 2) is embedded as base64 in
 entry_image.py, so the run needs nothing outside this repository. The bytes
@@ -21,7 +21,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from entry_image import image_bytes
 
 
-MAX_BYTES = 1024 * 1024  # the bounty gate: at most 1 MiB, 1024x1024
+MAX_BYTES = 1024 * 1024  # the bounty gate: at most 1 MiB
+EXPECTED_SIZE = (1024, 1024)  # ... and exactly 1024x1024, square
 
 
 def jpeg_dimensions(data):
@@ -47,7 +48,7 @@ def checked_image_bytes():
         raise ValueError("embedded picture is not a JPEG or PNG")
     if len(data) > MAX_BYTES:
         raise ValueError("embedded picture is over the 1 MiB gate")
-    if data.startswith(b"\xff\xd8\xff") and jpeg_dimensions(data) != (1024, 1024):
+    if data.startswith(b"\xff\xd8\xff") and jpeg_dimensions(data) != EXPECTED_SIZE:
         raise ValueError("embedded picture is not 1024x1024")
     return data
 

@@ -9,11 +9,11 @@ bounty "The Cat Clearly Did Not Knock Over That Mug": one square picture of a
 house cat sitting calmly beside a freshly knocked-over coffee mug, coffee
 spilled beside it, the cat wearing a look of total innocence.
 
-A plump silver-grey British Shorthair sits primly on the kitchen table,
-front paws neatly together, staring straight at the viewer with huge amber
-eyes — while a teal mug lies toppled beside her, coffee dripping off the
-table edge, and a trail of coffee paw prints leads straight to her paws.
-One paw print is on her chest. It was clearly like that when she got here.
+A plump ginger tabby sits primly on the kitchen table, front paws neatly
+together, staring straight at the viewer with huge wide eyes — while a red
+mug lies toppled beside him, coffee dripping off the table edge, and a trail
+of coffee paw prints leads straight to his paws. One print is on his chest.
+It was clearly like that when he got here.
 
 The artwork was generated with Muse Image 2 and is embedded in
 `entry_image.py` as base64. The bytes are JPEG, which the bounty gate accepts
