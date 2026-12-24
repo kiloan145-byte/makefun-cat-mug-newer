@@ -1,11 +1,14 @@
 """Entry for make.fun: The Cat Clearly Did Not Knock Over That Mug.
 
-Writes one square picture to /output/entry.png: a close-up of a chubby
-ginger tabby caught red-pawed on a kitchen table — one paw still resting
-on the tipped red coffee mug, the other raised in a "wasn't me" shrug,
-enormous shocked innocent eyes staring at the camera, tiny "o" mouth,
-coffee splashing across the table, paw prints trailing away, droplets
-on its whiskers. Clearly, he did not knock over that mug.
+Writes one square picture to /output/entry.png: a chubby grey British
+Shorthair sitting calmly and primly upright on a wooden kitchen table,
+front paws neatly together, tail curled round, huge wide amber eyes
+staring at the camera with a completely unbothered deadpan innocent
+expression. Beside him a bright blue coffee mug lies freshly tipped on
+its side with a small coffee puddle, three coffee paw prints trail
+straight to his paws, and one paw print is stamped on his chest.
+Clean composition, no splash, no clutter: the calm wide-eyed denial
+sells the joke at once. Clearly, he did not knock over that mug.
 
 The artwork (generated with Muse Image 2) is embedded as base64 in
 entry_image.py, so the run needs nothing outside this repository. The bytes
